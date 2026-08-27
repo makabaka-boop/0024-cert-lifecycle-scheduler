@@ -1,0 +1,14 @@
+.git
+.gitignore
+Dockerfile
+benzhi.Dockerfile
+build_benzhi_docker.sh
+*.md
+!BENZHI_README.md
+!README.md
+node_modules
+vendor
+dist
+bin
+*.exe
+*.out
